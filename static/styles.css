@@ -1,84 +1,100 @@
-body {
+/* ===== GLOBAL ===== */
+
+body.dark-bg {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #0f172a;
-    color: #e2e8f0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f0f12;
+    color: #eaeaea;
 }
 
-header {
-    background-color: #1e293b;
+.container {
+    max-width: 1100px;
+    margin: 60px auto;
     padding: 20px;
+}
+
+.center {
     text-align: center;
 }
 
-h1 {
-    margin: 0;
+/* ===== TITLES ===== */
+
+.main-title {
+    font-size: 48px;
+    letter-spacing: 4px;
+    color: #ff6a00;
+    margin-bottom: 10px;
 }
 
-main {
-    max-width: 1000px;
-    margin: 30px auto;
-    padding: 0 20px;
+.subtitle {
+    color: #888;
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    border-left: 4px solid #ff6a00;
+    padding-left: 15px;
+}
+
+/* ===== BUTTONS ===== */
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px 28px;
+    background: #1a1a1f;
+    color: #ff6a00;
+    border: 2px solid #ff6a00;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #ff6a00;
+    color: #000;
+    box-shadow: 0 0 15px rgba(255,106,0,0.7);
+}
+
+/* ===== MATCH CARDS ===== */
+
+.matches-wrapper {
+    display: grid;
+    gap: 20px;
 }
 
 .match-card {
-    background-color: #1e293b;
-    border-radius: 8px;
-    padding: 16px;
-    margin-bottom: 16px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    background: #1a1a1f;
+    padding: 20px;
+    border-left: 4px solid #ff6a00;
+    position: relative;
+}
+
+.match-card:hover {
+    box-shadow: 0 0 12px rgba(255,106,0,0.5);
 }
 
 .tournament {
     font-size: 14px;
-    color: #94a3b8;
+    color: #ff6a00;
+    margin-bottom: 8px;
+    text-transform: uppercase;
 }
 
 .teams {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: bold;
-    margin: 6px 0;
+    margin-bottom: 8px;
 }
 
 .meta {
-    font-size: 14px;
-    margin-top: 6px;
-}
-
-.status {
-    display: inline-block;
-    padding: 4px 8px;
-    border-radius: 4px;
-    font-size: 12px;
-    background-color: #334155;
-}
-
-.status.running {
-    background-color: #16a34a;
-}
-
-.status.finished {
-    background-color: #64748b;
-}
-
-.status.not_started {
-    background-color: #2563eb;
-}
-
-a {
-    color: #38bdf8;
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: underline;
-}
-
-footer {
-    text-align: center;
-    padding: 20px;
-    background-color: #1e293b;
-    margin-top: 40px;
-    font-size: 14px;
-    color: #94a3b8;
+    font-size: 13px;
+    color: #999;
 }
